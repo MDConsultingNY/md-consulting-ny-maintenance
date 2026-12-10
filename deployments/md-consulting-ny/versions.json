@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "helperVersion": "0.3.17",
+  "helperVersion": "0.3.18",
   "audited": {
     "ff": "6.2.18",
     "ff_pro": "6.2.18",
-    "cleantalk": "6.93",
+    "cleantalk": "6.94",
     "fluent_smtp": "2.5.0"
   }
 }
